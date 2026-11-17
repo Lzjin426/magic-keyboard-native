@@ -1,0 +1,14 @@
+# Generated application and driver packages are distributed as release assets.
+/MagicKeyboardNative.exe
+/driver/unsigned/
+/build/
+*.obj
+*.pdb
+*.ilk
+*.res
+*.tmp
+
+# Device identifiers and per-machine configuration remain local.
+/device-diagnostics.txt
+*diagnostics*.txt
+settings.bin
