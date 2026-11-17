@@ -10,6 +10,8 @@
 
 ## 打开程序
 
+从 [GitHub 开发版发布页](https://github.com/Lzjin426/magic-keyboard-native/releases/tag/v0.1.0-dev) 下载 Windows x64 压缩包并解压。
+
 双击同目录的 `MagicKeyboardNative.exe`。设置窗口使用 Windows 原生控件，任务栏通知区域显示蓝色的 `fn` 图标。
 
 - “应用设置”保存当前配置。
